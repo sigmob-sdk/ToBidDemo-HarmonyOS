@@ -11,6 +11,7 @@ export class ToBidSDK {
     let adConfig: ToBidAdConfig = new ToBidAdConfig(
       { appId: '50400', appKey: ''},
     );
+    // 配置SDK收集的可选设备信息
     let privacyController: TBCustomPrivacyController = new CustomPrivacyController()
     adConfig.setCustomPrivacyController(privacyController)
     // 设置用户ID 方便后续排查用户问题
