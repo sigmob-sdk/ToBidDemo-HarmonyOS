@@ -5,13 +5,13 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "certpath": "/Users/happyelements/.ohos/config/default_ToBidDemo-HarmonyOS_dgJPnhAjm0JJ5JMbt3H5ua0hEwJZhFWxRO-62IHo1XA=.cer",
-          "storePassword": "0000001B58C654066D81E816798C4EE1D2C088519231382F63CA25EFE284F3574D0789C7C46593035AD935",
-          "keyAlias": "debugKey",
-          "keyPassword": "0000001B2A6B3CC323DF39EF9BEA42BAFF492301AD5E33F48B4B98B412741D8338869E9D79160758DC0D7E",
-          "profile": "/Users/happyelements/.ohos/config/default_ToBidDemo-HarmonyOS_dgJPnhAjm0JJ5JMbt3H5ua0hEwJZhFWxRO-62IHo1XA=.p7b",
+          "storeFile": "/Users/happyelements/.ohos/tobid_config/keyStore.p12",
+          "storePassword": "00000019D042AC32B7CA841922994DBD252FA282F541ED146A437DE3D90E4BE591DA683D09A781A865",
+          "keyAlias": "tobid_store",
+          "keyPassword": "0000001994923D8A57EB3284DA36C409A68CD30014BA815D98DEC59A4F8CBC2DCC2220C914AA82EC20",
           "signAlg": "SHA256withECDSA",
-          "storeFile": "/Users/happyelements/.ohos/config/default_ToBidDemo-HarmonyOS_dgJPnhAjm0JJ5JMbt3H5ua0hEwJZhFWxRO-62IHo1XA=.p12"
+          "profile": "/Users/happyelements/.ohos/tobid_config/debug.p7b",
+          "certpath": "/Users/happyelements/.ohos/tobid_config/debug.cer"
         }
       }
     ],
