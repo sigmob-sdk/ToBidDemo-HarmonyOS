@@ -2,14 +2,17 @@ import { window } from '@kit.ArkUI';
 import { common } from '@kit.AbilityKit';
 import { Logger } from 'wind_common';
 import Constant from '../../common/Constant';
-import { ToBidAd, ToBidAdConfig } from '@tobid/adsdk';
+import { TBCustomPrivacyController, ToBidAd, ToBidAdConfig } from '@tobid/adsdk';
 import { BusinessError } from '@kit.BasicServicesKit';
+import { CustomPrivacyController } from './CustomPrivacyController';
 
 export class ToBidSDK {
   static onWindowStageCreate(windowStage: window.WindowStage, context: common.UIAbilityContext) {
-    let adConfig: ToBidAdConfig = new ToBidAdConfig({
-      appId: '50400', appKey: ''
-    });
+    let adConfig: ToBidAdConfig = new ToBidAdConfig(
+      { appId: '50400', appKey: ''},
+    );
+    let privacyController: TBCustomPrivacyController = new CustomPrivacyController()
+    adConfig.setCustomPrivacyController(privacyController)
     // 设置用户ID 方便后续排查用户问题
     ToBidAd.userId('your user id');
     ToBidAd.initialized(context, windowStage, adConfig).then(() => {
