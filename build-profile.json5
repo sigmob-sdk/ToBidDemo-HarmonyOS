@@ -5,10 +5,10 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "storeFile": "/Users/happyelements/.ohos/tobid_config/keyStore.p12",
-          "storePassword": "00000019D042AC32B7CA841922994DBD252FA282F541ED146A437DE3D90E4BE591DA683D09A781A865",
+          "storeFile": "/Users/happyelements/.ohos/tobid_config/key_store.p12",
+          "storePassword": "00000019CD1EA264342568FFD52E9E6F7DD0AAE6235DFE165A75D5B01D85E8BC690F3848F9A54AA485",
           "keyAlias": "tobid_store",
-          "keyPassword": "0000001994923D8A57EB3284DA36C409A68CD30014BA815D98DEC59A4F8CBC2DCC2220C914AA82EC20",
+          "keyPassword": "00000019A393D9D971367FF3F8CB755B88E7C513249DEDB9DBBE3516D81F4380A0659B489ADE38B692",
           "signAlg": "SHA256withECDSA",
           "profile": "/Users/happyelements/.ohos/tobid_config/debug.p7b",
           "certpath": "/Users/happyelements/.ohos/tobid_config/debug.cer"
