@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "custom_gdt_adapter",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}

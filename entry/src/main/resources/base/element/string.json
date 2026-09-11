@@ -10,12 +10,23 @@
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
+      "value": "ToBidDemo"
     },
     {
       "name": "permission_reason",
-      "value": "授权demo使用对应权限"
+      "value": "Demo使用权限"
+    },
+    {
+      "name": "home_title",
+      "value": "首页"
+    },
+    {
+      "name": "setting_title",
+      "value": "设置"
+    },
+    {
+      "name": "sdk_log_title",
+      "value": "SDK 日志"
     }
-
   ]
 }

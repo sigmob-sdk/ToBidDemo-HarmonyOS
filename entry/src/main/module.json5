@@ -10,6 +10,7 @@
     ],
     "deliveryWithInstall": true,
     "installationFree": false,
+    "routerMap": "$profile:route_map",
     "pages": "$profile:main_pages",
     "abilities": [
       {
@@ -17,9 +18,10 @@
         "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:EntryAbility_desc",
         "icon": "$media:layered_image",
-        "label": "$string:app_name",
+        "label": "$string:EntryAbility_label",
         "startWindowIcon": "$media:startIcon",
         "startWindowBackground": "$color:start_window_background",
+        "orientation": "auto_rotation",
         "exported": true,
         "skills": [
           {
@@ -27,8 +29,26 @@
               "entity.system.home"
             ],
             "actions": [
-              "action.system.home"
+              "ohos.want.action.home"
             ]
+          }
+        ]
+      }
+    ],
+    "querySchemes": [
+      "weixin",
+      "wxopensdk"
+    ],
+    "extensionAbilities": [
+      {
+        "name": "EntryBackupAbility",
+        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
+        "type": "backup",
+        "exported": false,
+        "metadata": [
+          {
+            "name": "ohos.extension.backup",
+            "resource": "$profile:backup_config"
           }
         ]
       }
@@ -75,7 +95,7 @@
         }
       },
       {
-        "name": 'ohos.permission.GYROSCOPE',
+        "name": 'ohos.permission.VIBRATE',
         "reason": '$string:permission_reason',
         "usedScene": {
           "abilities": [
@@ -105,28 +125,14 @@
         }
       },
       {
-        "name": 'ohos.permission.STORE_PERSISTENT_DATA',
-        "reason": '$string:permission_reason',
+        "name": "ohos.permission.STORE_PERSISTENT_DATA",
+        "reason": "$string:permission_reason",
         "usedScene": {
           "abilities": [
             "EntryAbility"
           ],
           "when": "inuse"
         }
-      }
-    ],
-    "extensionAbilities": [
-      {
-        "name": "EntryBackupAbility",
-        "srcEntry": "./ets/entrybackupability/EntryBackupAbility.ets",
-        "type": "backup",
-        "exported": false,
-        "metadata": [
-          {
-            "name": "ohos.extension.backup",
-            "resource": "$profile:backup_config"
-          }
-        ]
       }
     ]
   }

@@ -9,6 +9,10 @@
       "value": "#f2690b"
     },
     {
+      "name": "mainPage_backgroundColor",
+      "value": "#F1F3F5"
+    },
+    {
       "name": "tabs_selected",
       "value": "#f2690b"
     },
@@ -17,24 +21,20 @@
       "value": "#8a8a8a"
     },
     {
-      "name": "mainPage_backgroundColor",
-      "value": "#F1F3F5"
-    },
-    {
-      "name": "font_main_color_light",
-      "value": "#ffffff"
+      "name": "font_gray_color",
+      "value": "#8a8a8a"
     },
     {
       "name": "font_main_color_dark",
       "value": "#000000"
     },
     {
-      "name": "font_gray_color",
-      "value": "#8a8a8a"
+      "name": "log_filter_selected",
+      "value": "#E53935"
     },
     {
-      "name": "gray",
-      "value": "#328a8a8a"
+      "name": "log_filter_normal",
+      "value": "#2196F3"
     }
   ]
 }

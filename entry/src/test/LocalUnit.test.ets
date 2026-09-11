@@ -1,4 +1,11 @@
 import { describe, beforeAll, beforeEach, afterEach, afterAll, it, expect } from '@ohos/hypium';
+import { TBType } from '@tobid/adsdk';
+import {
+  deserializeFilterGroups,
+  FilterGroupRule,
+  serializeFilterGroups
+} from '../main/ets/models/FilterRule';
+import { buildNativeAdRequest } from '../main/ets/ads/nativeAd/model/NativeAdRequest';
 
 export default function localUnitTest() {
   describe('localUnitTest', () => {
@@ -29,5 +36,52 @@ export default function localUnitTest() {
       expect(a).assertContain(b);
       expect(a).assertEqual(a);
     });
+
+    it('keepsConditionsInSameFilterGroup', 0, () => {
+      const groups: FilterGroupRule[] = [{
+        id: 'group-1',
+        placementId: 'banner-slot',
+        conditions: [
+          { field: TBType.FilterKey.channelId, operator: '=', value: '13' },
+          { field: TBType.FilterKey.ecpm, operator: '>', value: '100' }
+        ]
+      }];
+
+      const restored = deserializeFilterGroups(serializeFilterGroups(groups));
+
+      expect(restored.length).assertEqual(1);
+      expect(restored[0].conditions.length).assertEqual(2);
+      expect(restored[0].placementId).assertEqual('banner-slot');
+    });
+
+    it('migratesLegacyRulesAsIndependentGroups', 0, () => {
+      const legacy = JSON.stringify([
+        { placementId: 'slot-1', field: 'channelId', operator: '=', value: '13' },
+        { placementId: 'slot-1', field: 'ecpm', operator: '>', value: '100' }
+      ]);
+
+      const restored = deserializeFilterGroups(legacy);
+
+      expect(restored.length).assertEqual(2);
+      expect(restored[0].conditions.length).assertEqual(1);
+      expect(restored[1].conditions.length).assertEqual(1);
+    });
+
+    it('buildsNativeAdRequestWithValidCustomSize', 0, () => {
+      const request = buildNativeAdRequest('native-slot', 320, 180);
+
+      expect(request.placementId).assertEqual('native-slot');
+      expect(request.adWidth).assertEqual(320);
+      expect(request.adHeight).assertEqual(180);
+    });
+
+    it('ignoresIncompleteNativeAdCustomSize', 0, () => {
+      const request = buildNativeAdRequest('native-slot', 320, undefined);
+
+      expect(request.placementId).assertEqual('native-slot');
+      expect(request.adWidth).assertUndefined();
+      expect(request.adHeight).assertUndefined();
+    });
+
   });
 }

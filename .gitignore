@@ -1,13 +1,52 @@
+# Dependencies & build
 /node_modules
 /oh_modules
-/local.properties
-/.idea
+**/oh_modules
 **/build
+**/.hvigor
 /.hvigor
+/libs
+/.local_adn_sdks
+/local.properties
 .cxx
+.zip
+.tgz
+**/oh-package-lock.json5
+*-lock.json5
+
+# IDE / local tooling
+/.idea
 /.clangd
 /.clang-format
 /.clang-tidy
 **/.test
-/.appanalyzer
-**/oh-package-lock.json5
+.DS_Store
+**/.DS_Store
+*.log
+.marscode/
+.skillhub-login.log
+.workbuddy
+.worktrees
+.qoderignore
+.qoder/
+
+# Signing & credentials (never commit)
+/.ohos/
+*.p12
+*.p7b
+*.cer
+*.csr
+.ohpmrc.local
+build-profile.json5.local
+
+# Internal SDK source / CI (this repo is the media Demo)
+/adsdk/
+/sigmob_common/
+/tobid_csj_adapter/
+/tobid_gdt_adapter/
+/tobid_gromore_adapter/
+/tobid_huawei_adapter/
+/tobid_ks_adapter/
+/.build-sdk/
+/docs/
+/scripts/

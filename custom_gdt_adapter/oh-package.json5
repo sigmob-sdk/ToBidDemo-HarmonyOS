@@ -1,0 +1,13 @@
+{
+  "name": "@custom/gdt_adapter",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@gdt/gdt-union-sdk": "1.4.0",
+    "@sigmob/common": "1.0.2",
+    "@tobid/adsdk": "5.0.0"
+  }
+}

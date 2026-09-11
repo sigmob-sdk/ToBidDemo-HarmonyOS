@@ -1,0 +1,69 @@
+{
+  "routerMap": [
+    {
+      "name": "RewardVideoAdPage",
+      "pageSourceFile": "src/main/ets/ads/rewardVideoAd/view/Index.ets",
+      "buildFunction": "PageBuilder"
+    },
+    {
+      "name": "InterstitialPage",
+      "pageSourceFile": "src/main/ets/ads/interstitialAd/view/Index.ets",
+      "buildFunction": "PageBuilder"
+    },
+    {
+      "name": "NativeAdPage",
+      "pageSourceFile": "src/main/ets/ads/nativeAd/view/NativeAdDemoPage.ets",
+      "buildFunction": "PageBuilder"
+    },
+    {
+      "name": "SplashAdPage",
+      "pageSourceFile": "src/main/ets/ads/splashAd/view/Index.ets",
+      "buildFunction": "PageBuilder"
+    },
+    {
+      "name": "BannerAdPage",
+      "pageSourceFile": "src/main/ets/ads/bannerAd/BannerAdDemoPage.ets",
+      "buildFunction": "PageBuilder"
+    },
+    {
+      "name": "SdkSettingPage",
+      "pageSourceFile": "src/main/ets/views/settings/SdkSettingView.ets",
+      "buildFunction": "SdkSettingPageBuilder"
+    },
+    {
+      "name": "PreInitSdkPage",
+      "pageSourceFile": "src/main/ets/views/settings/PreInitSdkView.ets",
+      "buildFunction": "PreInitSdkPageBuilder"
+    },
+    {
+      "name": "AdFilterPage",
+      "pageSourceFile": "src/main/ets/views/settings/AdFilterView.ets",
+      "buildFunction": "AdFilterPageBuilder"
+    },
+    {
+      "name": "AppCustomGroupPage",
+      "pageSourceFile": "src/main/ets/views/settings/AppCustomGroupView.ets",
+      "buildFunction": "AppCustomGroupPageBuilder"
+    },
+    {
+      "name": "SlotCustomGroupPage",
+      "pageSourceFile": "src/main/ets/views/settings/SlotCustomGroupView.ets",
+      "buildFunction": "SlotCustomGroupPageBuilder"
+    },
+    {
+      "name": "DevicePermissionPage",
+      "pageSourceFile": "src/main/ets/views/settings/DevicePermissionView.ets",
+      "buildFunction": "DevicePermissionPageBuilder"
+    },
+    {
+      "name": "DeviceInfoPage",
+      "pageSourceFile": "src/main/ets/views/settings/DeviceInfoView.ets",
+      "buildFunction": "DeviceInfoPageBuilder"
+    },
+    {
+      "name": "SdkLogPage",
+      "pageSourceFile": "src/main/ets/views/settings/SdkLogView.ets",
+      "buildFunction": "SdkLogPageBuilder"
+    }
+  ]
+}

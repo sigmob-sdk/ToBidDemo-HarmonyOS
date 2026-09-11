@@ -4,8 +4,19 @@
     "arkOptions": {
       "runtimeOnly": {
         "packages": [
-          '@tobid/gdt_adapter'
+          "@custom/gdt_adapter",
+          "@tobid/gdt_adapter",
+          "@tobid/csj_adapter",
+          "@tobid/kuaishou_adapter",
+          "@tobid/huawei_adapter",
+          "@tobid/gromore_adapter",
+          "@tencent/wechat_open_sdk"
         ]
+      }
+    },
+    "resOptions": {
+      "copyCodeResource": {
+        "enable": false
       }
     }
   },
@@ -15,7 +26,7 @@
       "arkOptions": {
         "obfuscation": {
           "ruleOptions": {
-            "enable": true,
+            "enable": false,
             "files": [
               "./obfuscation-rules.txt"
             ]
@@ -29,7 +40,7 @@
       "name": "default"
     },
     {
-      "name": "ohosTest",
+      "name": "ohosTest"
     }
   ]
 }

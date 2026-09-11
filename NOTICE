@@ -1,0 +1,4 @@
+Third-party components under `tobid-sdk-ohos/` (ToBid aggregation HAR and
+ad-network SDKs such as CSJ, GDT, Kuaishou, Huawei) are redistributed only
+for running this Demo. Their licenses are owned by the respective vendors
+and are not covered by the Apache 2.0 license of this Demo source tree.

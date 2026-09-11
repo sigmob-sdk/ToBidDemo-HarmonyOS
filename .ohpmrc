@@ -1,1 +1,4 @@
+# Public ohpm registries for this Demo.
+# Put credentials in ~/.ohpmrc. Never commit _auth.
 registry=https://ohpm.openharmony.cn/ohpm/,https://ohpm.sigmob.com/repos/ohpm
+@sigmob:registry=https://ohpm.sigmob.com/repos/ohpm

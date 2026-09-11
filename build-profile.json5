@@ -1,28 +1,14 @@
 {
   "app": {
-    "signingConfigs": [
-      {
-        "name": "default",
-        "type": "HarmonyOS",
-        "material": {
-          "storeFile": "/Users/happyelements/.ohos/tobid_config/key_store.p12",
-          "storePassword": "00000019CD1EA264342568FFD52E9E6F7DD0AAE6235DFE165A75D5B01D85E8BC690F3848F9A54AA485",
-          "keyAlias": "tobid_store",
-          "keyPassword": "00000019A393D9D971367FF3F8CB755B88E7C513249DEDB9DBBE3516D81F4380A0659B489ADE38B692",
-          "signAlg": "SHA256withECDSA",
-          "profile": "/Users/happyelements/.ohos/tobid_config/debug.p7b",
-          "certpath": "/Users/happyelements/.ohos/tobid_config/debug.cer"
-        }
-      }
-    ],
     "products": [
       {
         "name": "default",
-        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
         "compatibleSdkVersion": "5.0.0(12)",
         "runtimeOS": "HarmonyOS",
         "buildOption": {
           "strictMode": {
+            "caseSensitiveCheck": true,
             "useNormalizedOHMUrl": true
           }
         }
@@ -30,7 +16,7 @@
     ],
     "buildModeSet": [
       {
-        "name": "debug",
+        "name": "debug"
       },
       {
         "name": "release"
@@ -49,6 +35,10 @@
           ]
         }
       ]
+    },
+    {
+      "name": "custom_gdt_adapter",
+      "srcPath": "./custom_gdt_adapter"
     }
   ]
 }
