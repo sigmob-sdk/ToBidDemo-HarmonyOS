@@ -7,7 +7,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@gdt/gdt-union-sdk": "1.4.0",
-    "@sigmob/common": "1.0.2",
-    "@tobid/adsdk": "5.0.0"
+    "@sigmob/common": "1.0.5",
+    "@tobid/adsdk": "5.1.0"
   }
 }

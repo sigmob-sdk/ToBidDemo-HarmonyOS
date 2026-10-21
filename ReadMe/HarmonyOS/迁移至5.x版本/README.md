@@ -47,7 +47,7 @@
 ```json5
 {
   "dependencies": {
-    "@tobid/adsdk": "5.0.0",
+    "@tobid/adsdk": "5.1.0",
     "@sigmob/common": "^1.0.0"
   }
 }
@@ -91,7 +91,7 @@ ohpm install
 | 华为 | `@tobid/huawei_adapter` | 依赖系统 AdsKit |
 | 穿山甲 | `@tobid/csj_adapter` | — |
 | 优量汇 | `@tobid/gdt_adapter` | — |
-| 快手 | `@tobid/kuaishou_adapter` | HAR 文件名为 `tobid_ks_adapter-5.0.0.har`，包名仍是 `kuaishou_adapter` |
+| 快手 | `@tobid/kuaishou_adapter` | HAR 文件名为 `tobid_ks_adapter-5.1.0.har`，包名仍是 `kuaishou_adapter` |
 | GroMore | `@tobid/gromore_adapter` | 与穿山甲共用渠道 SDK，版本须一致 |
 | Sigmob | — | 新版**未提供可用实现**，若旧工程引入过请移除 |
 
