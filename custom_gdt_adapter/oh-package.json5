@@ -8,6 +8,6 @@
   "dependencies": {
     "@gdt/gdt-union-sdk": "1.4.0",
     "@sigmob/common": "1.0.5",
-    "@tobid/adsdk": "5.1.0"
+    "@tobid/adsdk": "5.1.3"
   }
 }

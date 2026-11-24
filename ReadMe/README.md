@@ -1,6 +1,6 @@
 # ToBid HarmonyOS 媒体接入文档
 
-> SDK 包名：`@tobid/adsdk`（本 Demo 附带 HAR 版本 5.1.0）  
+> SDK 包名：`@tobid/adsdk`（本 Demo 附带 HAR 版本 5.1.3）  
 > 适用系统：HarmonyOS Next（API 12+）  
 > 编程语言：ArkTS  
 > 文档目录：`ReadMe/HarmonyOS/`
@@ -11,9 +11,9 @@
 
 ### 老版本升级
 
-| 文档 | 说明 |
-|------|------|
-| [迁移至 5.x 版本](./HarmonyOS/迁移至5.x版本/README.md) | 2.x / 旧 5.x → 当前 5.1.0 的不兼容变更 |
+| 文档 | 说明                            |
+|------|-------------------------------|
+| [迁移至 5.x 版本](./HarmonyOS/迁移至5.x版本/README.md) | 2.x / 旧 5.x → 当前 5.1.3 的不兼容变更 |
 
 ### 必读
 

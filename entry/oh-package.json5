@@ -1,6 +1,6 @@
 {
   "name": "entry",
-  "version": "5.1.0",
+  "version": "5.1.3",
   "description": "Please describe the basic information.",
   "main": "",
   "author": "",
@@ -9,11 +9,11 @@
     "@custom/gdt_adapter": "file:../custom_gdt_adapter",
     "@tencent/wechat_open_sdk": "^1.0.16",
     "@sigmob/common": "1.0.5",
-    "@tobid/adsdk": "5.1.0",
-    "@tobid/gdt_adapter": "5.1.0",
-    "@tobid/csj_adapter": "5.1.0",
-    "@tobid/kuaishou_adapter": "5.1.0",
-    "@tobid/huawei_adapter": "5.1.0",
-    "@tobid/gromore_adapter": "5.1.0"
+    "@tobid/adsdk": "5.1.3",
+    "@tobid/gdt_adapter": "5.1.3",
+    "@tobid/csj_adapter": "5.1.3",
+    "@tobid/kuaishou_adapter": "5.1.3",
+    "@tobid/huawei_adapter": "5.1.3",
+    "@tobid/gromore_adapter": "5.1.3"
   }
 }

@@ -3,7 +3,7 @@ import { InlineFilterView } from "../../../component/InlineFilterView"
 import { InlineLoadGroupView } from "../../../component/InlineLoadGroupView"
 import { RouterParam } from "../../../constants/Types"
 import { AdSlotType, App, SlotId } from "../../../models/App"
-import { ViewModel } from "../viewmodel/ViewModel"
+import { ViewModel } from "../viewModel/ViewModel"
 import { ToBidAdSDK, WaterfallFilter } from "@tobid/adsdk"
 
 /**

@@ -4,7 +4,7 @@ import { InlineFilterView } from '../../../component/InlineFilterView'
 import { InlineLoadGroupView } from '../../../component/InlineLoadGroupView'
 import { RouterParam } from '../../../constants/Types'
 import { AdSlotType, App, SlotId } from '../../../models/App'
-import { ViewModel } from '../viewmodel/ViewModel'
+import { ViewModel } from '../viewModel/ViewModel'
 
 /**
  * 开屏广告页面构建器
