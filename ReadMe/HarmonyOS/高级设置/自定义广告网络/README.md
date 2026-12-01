@@ -60,7 +60,7 @@ SDK 侧的装载过程是**全自动**的：SDK 读取策略下发的 `module_na
   "main": "Index.ets",
   "dependencies": {
     "@sigmob/common": "1.0.5",
-    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.3.har"
+    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.4.har"
   }
 }
 ```

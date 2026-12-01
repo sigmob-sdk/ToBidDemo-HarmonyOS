@@ -10,7 +10,7 @@ registry=https://ohpm.openharmony.cn/ohpm/,https://ohpm.sigmob.com/repos/ohpm
 
 多个仓库地址用英文逗号分隔，按书写顺序优先。`https://ohpm.sigmob.com/repos/ohpm` 为 ToBid 鸿蒙远程仓库。
 
-本 Demo 使用仓库内 HAR（`tobid-sdk-ohos/`）。自有工程也可改为远程版本号，例如 `"@tobid/adsdk": "5.1.3"`。
+本 Demo 使用仓库内 HAR（`tobid-sdk-ohos/`）。自有工程也可改为远程版本号，例如 `"@tobid/adsdk": "5.1.4"`。
 
 渠道 Adapter HAR 内部写的是版本号（如 `"@csj/openadsdk": "7.6.4"`），**不会**因为业务模块写了 `file:` 就改走本地。必须在工程根 `oh-package.json5` 用 `overrides` 把聚合 SDK 和渠道 SDK 都钉到本地 HAR，否则 `ohpm install` 仍会去远程仓拉包（穿山甲未上架时就会报 `00617101` / `NOTFOUND`）。
 
@@ -26,7 +26,7 @@ registry=https://ohpm.openharmony.cn/ohpm/,https://ohpm.sigmob.com/repos/ohpm
 | API | API 12+               |
 | IDE | DevEco Studio 5.0+    |
 | 语言 | ArkTS（推荐 Strict Mode） |
-| 核心包 | `@tobid/adsdk` 5.1.3  |
+| 核心包 | `@tobid/adsdk` 5.1.4  |
 
 ## 3. 聚合 SDK 引入
 
@@ -35,7 +35,7 @@ registry=https://ohpm.openharmony.cn/ohpm/,https://ohpm.sigmob.com/repos/ohpm
 ```json5
 {
   "dependencies": {
-    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.3.har",
+    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.4.har",
     "@sigmob/common": "1.0.5"
   }
 }
@@ -54,12 +54,12 @@ ohpm install
 ```json5
 {
   "dependencies": {
-    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.3.har",
-    "@tobid/huawei_adapter": "file:../tobid-sdk-ohos/AdNetworks/huawei/tobid_huawei_adapter-5.1.3.har",
-    "@tobid/csj_adapter": "file:../tobid-sdk-ohos/AdNetworks/csj/tobid_csj_adapter-5.1.3.har",
-    "@tobid/gdt_adapter": "file:../tobid-sdk-ohos/AdNetworks/gdt/tobid_gdt_adapter-5.1.3.har",
-    "@tobid/kuaishou_adapter": "file:../tobid-sdk-ohos/AdNetworks/kuaishou/tobid_ks_adapter-5.1.3.har",
-    "@tobid/gromore_adapter": "file:../tobid-sdk-ohos/AdNetworks/gromore/tobid_gromore_adapter-5.1.3.har"
+    "@tobid/adsdk": "file:../tobid-sdk-ohos/Core/adsdk-5.1.4.har",
+    "@tobid/huawei_adapter": "file:../tobid-sdk-ohos/AdNetworks/huawei/tobid_huawei_adapter-5.1.4.har",
+    "@tobid/csj_adapter": "file:../tobid-sdk-ohos/AdNetworks/csj/tobid_csj_adapter-5.1.4.har",
+    "@tobid/gdt_adapter": "file:../tobid-sdk-ohos/AdNetworks/gdt/tobid_gdt_adapter-5.1.4.har",
+    "@tobid/kuaishou_adapter": "file:../tobid-sdk-ohos/AdNetworks/kuaishou/tobid_ks_adapter-5.1.4.har",
+    "@tobid/gromore_adapter": "file:../tobid-sdk-ohos/AdNetworks/gromore/tobid_gromore_adapter-5.1.4.har"
   }
 }
 ```

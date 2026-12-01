@@ -1,6 +1,6 @@
 # ToBid HarmonyOS Demo
 
-ToBid 聚合广告 SDK（`@tobid/adsdk` 5.1.3）的 HarmonyOS Next 示例工程。用于对照接入开屏、激励视频、插屏、横幅、原生广告，以及自定义 Adapter、原转自定义模板等能力。
+ToBid 聚合广告 SDK（`@tobid/adsdk` 5.1.4）的 HarmonyOS Next 示例工程。用于对照接入开屏、激励视频、插屏、横幅、原生广告，以及自定义 Adapter、原转自定义模板等能力。
 
 本仓库是**媒体 Demo**，不包含聚合 SDK 源码。运行依赖目录 `tobid-sdk-ohos/` 中的 HAR，以及 ToBid / 开放鸿蒙 ohpm 仓库中的公共依赖。
 
